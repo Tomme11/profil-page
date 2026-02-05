@@ -1,0 +1,58 @@
+body{
+    background: hsl(0, 0%, 8%);
+}
+main{
+    background-color: hsl(0, 0%, 20%);
+    width: 400px;
+    border: none;
+    border-radius: 20px;
+    margin: auto;
+    margin-top: 100px;
+    
+}
+header{
+    display: flex;
+    flex:2 1 375px;
+    flex-direction: column;
+}
+.avatar{
+    margin: auto;
+    padding: 40px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    
+}
+.sous{
+    color: rgba(255, 255, 255, 0.477);
+}
+header h2,.sous-titre{
+    text-align: center;
+    margin-top: -20px;
+    
+}
+.sous-titre{
+    color: hsl(75, 94%, 57%);
+}
+
+main p{
+    text-align:center;
+}
+ul{
+    list-style: none;
+}
+li{
+    margin-bottom: 20px;
+    width: 315px;
+    height: 40px;
+    text-align: center;
+    padding-top: 10px;
+    background: hsl(0, 0%, 12%);
+}
+a,h2{
+    color: hsl(0, 0%, 100%);
+    text-decoration: none;
+}
+.lien{
+    padding-bottom: 25px;
+}
